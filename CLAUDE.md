@@ -15,7 +15,7 @@ One page, `index.html`, with its own CSS and JavaScript, plus `architecture.png`
 - Use placeholders in examples. Never add real subscription ids, tenant ids or secrets.
 
 ## Deployment
-A push to `main` or `claude/aks-kubernetes-learning-dashboard-rgoki5` publishes the whole repo folder to GitHub Pages, including this file.
+A push to `main` publishes the whole repo folder to GitHub Pages, including this file.
 
 ## Current focus
 Not set. Last work (2026-07-30): worked example steps 5 to 8 (identity, Azure DevOps and the pipeline).

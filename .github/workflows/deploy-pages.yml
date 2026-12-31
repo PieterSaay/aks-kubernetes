@@ -2,7 +2,7 @@ name: Deploy static content to Pages
 
 on:
   push:
-    branches: ["claude/aks-kubernetes-learning-dashboard-rgoki5", "main"]
+    branches: ["main"]
   workflow_dispatch:
 
 permissions:
