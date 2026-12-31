@@ -1,4 +1,4 @@
-# Kubernetes Field Manual (repo: AKS-kubernetes)
+# Kubernetes Field Manual (repo: aks-kubernetes)
 
 Learning site for Kubernetes on AKS: 28 stages, from containers to certification prep, with a worked example.
 
